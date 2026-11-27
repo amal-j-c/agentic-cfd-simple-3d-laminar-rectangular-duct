@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "openfoam_version": "Foundation v14",
+  "verification_scope": "Dictionary parsing and compatibility checks against the installed tutorials, templates, and source. Runtime behavior and numerical convergence are pending.",
+  "references": [
+    "/opt/openfoam14/tutorials/incompressibleFluid/pitzDailySteady/system/fvSchemes",
+    "/opt/openfoam14/tutorials/incompressibleFluid/pitzDailySteady/system/fvSolution",
+    "/opt/openfoam14/tutorials/incompressibleFluid/pitzDailySteady/system/controlDict",
+    "/opt/openfoam14/etc/caseDicts/functions/surfaceFieldValue/patchFlowRate",
+    "/opt/openfoam14/etc/caseDicts/functions/surfaceFieldValue/surfaceValue.cfg",
+    "/opt/openfoam14/applications/modules/incompressibleFluid/correctPressure.C",
+    "/opt/openfoam14/applications/modules/basicFluidSolver/basicFluidSolver.C",
+    "/opt/openfoam14/src/finiteVolume/cfdTools/general/solutionControl/convergenceControl/singleRegionConvergenceControl/singleRegionConvergenceControl.C"
+  ],
+  "checks": {
+    "dictionary_parsing": {
+      "status": "PASS",
+      "evidence": "Installed v14 foamDictionary -expand parsed all three files and expanded pcorr from p."
+    },
+    "solver_selection": {
+      "status": "PASS",
+      "evidence": "foamRun and libincompressibleFluidSolver.so are installed. controlDict selects incompressibleFluid."
+    },
+    "steady_coupling": {
+      "status": "PASS",
+      "evidence": "SIMPLE with momentum predictor, standard pressure correction, and zero extra non-orthogonal correctors. The validated mesh has maximum non-orthogonality of 0 degrees."
+    },
+    "spatial_discretization": {
+      "status": "PASS",
+      "evidence": "Matches pitzDailySteady for the applicable operators. Linear-upwind reconstruction is formally second order on this structured grid with upwind bias. Centered linear gradients, interpolation, and diffusion use the same second-order spatial basis."
+    },
+    "linear_solvers": {
+      "status": "PASS",
+      "evidence": "GAMG handles the elliptic pressure system and smoothSolver with symmetric Gauss-Seidel handles momentum. Absolute per-solve tolerance 1e-9 with relative early exit disabled keeps linear error below the outer target."
+    },
+    "under_relaxation": {
+      "status": "PASS",
+      "evidence": "Pressure field factor 0.3 damps pressure updates. Velocity equation factor 0.7 stabilizes the momentum update while allowing larger corrections."
+    },
+    "outer_convergence": {
+      "status": "PASS",
+      "evidence": "SIMPLE checks the latest iteration's initial residuals against 1e-6 for both fields. This controls outer termination independently of per-solve tolerances."
+    },
+    "iteration_limit": {
+      "status": "PASS",
+      "evidence": "Fixed unit iteration increment from 0 to 2000, with earlier exit on residual convergence."
+    },
+    "field_write_interval": {
+      "status": "PASS",
+      "evidence": "Writes solution fields every 100 iterations."
+    },
+    "inlet_flow_monitor": {
+      "status": "PASS",
+      "evidence": "Installed patchFlowRate template pattern. Sums outward-positive volumetric phi in m3/s on inlet every iteration."
+    },
+    "outlet_flow_monitor": {
+      "status": "PASS",
+      "evidence": "Installed patchFlowRate template pattern. Sums outward-positive volumetric phi in m3/s on outlet every iteration."
+    },
+    "continuity_monitor": {
+      "status": "PASS",
+      "evidence": "Installed incompressibleFluid pressure corrector invokes built-in continuity reporting. basicFluidSolver logs local, global and cumulative continuity errors. The sum of signed patch flows provides the net boundary imbalance."
+    },
+    "foundation_v14_reference_compatibility": {
+      "status": "PASS",
+      "evidence": "Cross-checked pitzDailySteady, installed patch-flow templates, and module source. Verification is static and no solver run was performed."
+    }
+  }
+}

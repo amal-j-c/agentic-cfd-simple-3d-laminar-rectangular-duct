@@ -1,0 +1,234 @@
+{
+  "status": "PASS",
+  "target_solver_module": "incompressibleFluid",
+  "fluid": {
+    "name": "Water",
+    "density_kg_m3": 1000,
+    "dynamic_viscosity_Pa_s": 0.001,
+    "kinematic_viscosity_m2_s": 1e-06,
+    "viscosity_model": "constant"
+  },
+  "assumptions": {
+    "dimensions": 3,
+    "steady_state_target": true,
+    "incompressible": true,
+    "newtonian": true,
+    "laminar": true,
+    "isothermal": true,
+    "gravity_m_s2": [
+      0,
+      0,
+      0
+    ],
+    "pressure": "Kinematic gauge pressure",
+    "steady_discretization": "Deferred to numerical setup",
+    "density_and_dynamic_viscosity": "Reference properties for flow calculations. The incompressible solver inputs kinematic viscosity."
+  },
+  "boundary_conditions": {
+    "inlet": {
+      "U": {
+        "type": "fixedValue",
+        "value_m_s": [
+          0.02,
+          0,
+          0
+        ]
+      },
+      "p": {
+        "type": "zeroGradient"
+      }
+    },
+    "outlet": {
+      "U": {
+        "type": "zeroGradient"
+      },
+      "p": {
+        "type": "fixedValue",
+        "value_m2_s2": 0
+      }
+    },
+    "walls": {
+      "U": {
+        "type": "noSlip"
+      },
+      "p": {
+        "type": "zeroGradient"
+      }
+    }
+  },
+  "duct_dimensions_m": [
+    0.2,
+    0.02,
+    0.01
+  ],
+  "flow_estimates": {
+    "inlet_area_m2": 0.0002,
+    "wetted_perimeter_m": 0.06,
+    "mean_inlet_speed_m_s": 0.02,
+    "hydraulic_diameter_m": 0.013333333333333334,
+    "reynolds_number": 266.6666666666667,
+    "volumetric_flow_m3_s": 4.000000000000001e-06,
+    "mass_flow_kg_s": 0.004000000000000001,
+    "basis": "Dh = 4A/P; Re = U Dh/nu; Q = UA; mass flow = rho Q"
+  },
+  "installed_references": [
+    "/opt/openfoam14/tutorials/incompressibleFluid/venturiTube/constant/physicalProperties",
+    "/opt/openfoam14/tutorials/incompressibleFluid/venturiTube/constant/momentumTransport",
+    "/opt/openfoam14/tutorials/incompressibleFluid/pitzDailySteady/0/U",
+    "/opt/openfoam14/tutorials/incompressibleFluid/pitzDailySteady/0/p",
+    "/opt/openfoam14/src/physicalProperties/viscosityModels/constant/constantViscosityModel.C"
+  ],
+  "checks": {
+    "mesh_patch_inspection": {
+      "status": "PASS",
+      "evidence": {
+        "inlet": {
+          "type": "patch",
+          "faces": 200
+        },
+        "outlet": {
+          "type": "patch",
+          "faces": 200
+        },
+        "walls": {
+          "type": "wall",
+          "faces": 6000
+        }
+      }
+    },
+    "mesh_unchanged": {
+      "status": "PASS",
+      "evidence": "Compared SHA-256 hashes of 7 polyMesh files"
+    },
+    "initial_fields": {
+      "status": "PASS",
+      "evidence": {
+        "U_m_s": [
+          0,
+          0,
+          0
+        ],
+        "p_m2_s2": 0
+      }
+    },
+    "inlet_U": {
+      "status": "PASS",
+      "evidence": {
+        "type": "fixedValue",
+        "value_m_s": [
+          0.02,
+          0,
+          0
+        ]
+      }
+    },
+    "inlet_p": {
+      "status": "PASS",
+      "evidence": {
+        "type": "zeroGradient"
+      }
+    },
+    "outlet_U": {
+      "status": "PASS",
+      "evidence": {
+        "type": "zeroGradient"
+      }
+    },
+    "outlet_p": {
+      "status": "PASS",
+      "evidence": {
+        "type": "fixedValue",
+        "value_m2_s2": 0
+      }
+    },
+    "walls_U": {
+      "status": "PASS",
+      "evidence": {
+        "type": "noSlip"
+      }
+    },
+    "walls_p": {
+      "status": "PASS",
+      "evidence": {
+        "type": "zeroGradient"
+      }
+    },
+    "U_dimensions": {
+      "status": "PASS",
+      "evidence": {
+        "exponents": [
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": "m/s"
+      }
+    },
+    "p_dimensions": {
+      "status": "PASS",
+      "evidence": {
+        "exponents": [
+          0,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": "m2/s2"
+      }
+    },
+    "nu_dimensions": {
+      "status": "PASS",
+      "evidence": {
+        "exponents": [
+          0,
+          2,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "units": "m2/s"
+      }
+    },
+    "water_properties": {
+      "status": "PASS",
+      "evidence": "nu = mu / rho = 1e-6 m2/s"
+    },
+    "laminar_momentum_transport": {
+      "status": "PASS",
+      "evidence": "simulationType laminar and constant Newtonian viscosity"
+    },
+    "hydraulic_diameter": {
+      "status": "PASS",
+      "evidence": 0.013333333333333334
+    },
+    "reynolds_number": {
+      "status": "PASS",
+      "evidence": 266.6666666666667
+    },
+    "volumetric_flow": {
+      "status": "PASS",
+      "evidence": 4.000000000000001e-06
+    },
+    "mass_flow": {
+      "status": "PASS",
+      "evidence": 0.004000000000000001
+    },
+    "foundation_v14_compatibility": {
+      "status": "PASS",
+      "evidence": "foamDictionary parsed all four files in openfoam14. Checked installed v14 tutorial patterns and the viscosity model's expected dimensions."
+    },
+    "setup_scope": {
+      "status": "PASS",
+      "evidence": "Gravity omitted and steady-state discretization deferred to numerical setup"
+    }
+  }
+}

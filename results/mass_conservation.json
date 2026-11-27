@@ -1,0 +1,91 @@
+{
+  "iteration": 156,
+  "source": "Saved surfaceFieldValue data cross-checked against the complete solver log",
+  "sign_convention": "Outward-positive. Signed inlet plus signed outlet gives net outward flow.",
+  "inlet_signed_m3_s": -4e-06,
+  "outlet_signed_m3_s": 3.9999999997e-06,
+  "net_outward_m3_s": -3e-16,
+  "relative_mass_conservation_error": 7.5e-11,
+  "relative_mass_conservation_error_percent": 7.5e-09,
+  "absolute_mass_imbalance_kg_s": 3e-13,
+  "density_kg_m3": 1000.0,
+  "peak_relative_imbalance_after_initialization": 1.0375e-08,
+  "peak_relative_imbalance_last_20": 9.5e-10,
+  "flow_windows": {
+    "inlet": {
+      "initial_signed_m3_s": -4e-06,
+      "all_iteration_signed_range_m3_s": [
+        -4e-06,
+        -4e-06
+      ],
+      "last_20_signed_range_m3_s": [
+        -4e-06,
+        -4e-06
+      ],
+      "last_20_peak_to_peak_m3_s": 0.0
+    },
+    "outlet": {
+      "initial_signed_m3_s": 0.0,
+      "all_iteration_signed_range_m3_s": [
+        3.9999999806e-06,
+        4.0000000415e-06
+      ],
+      "last_20_signed_range_m3_s": [
+        3.9999999962e-06,
+        4.0000000021e-06
+      ],
+      "last_20_peak_to_peak_m3_s": 5.9e-15
+    }
+  },
+  "last_20_iterations": [
+    137,
+    156
+  ],
+  "last_20_max_peak_to_peak_fraction_of_inlet_flow": 1.475e-09,
+  "continuity": {
+    "local": {
+      "all_iterations": {
+        "min": 1.908935881e-11,
+        "max": 3.19927047e-09,
+        "peak_absolute": 3.19927047e-09,
+        "last": 1.749530807e-10
+      },
+      "last_20_iterations": {
+        "min": 5.217653032e-11,
+        "max": 2.289903588e-10,
+        "peak_absolute": 2.289903588e-10,
+        "last": 1.749530807e-10
+      }
+    },
+    "global": {
+      "all_iterations": {
+        "min": -4.852209126e-10,
+        "max": 1.038201813e-09,
+        "peak_absolute": 1.038201813e-09,
+        "last": -6.539141815e-12
+      },
+      "last_20_iterations": {
+        "min": -9.599880665e-11,
+        "max": 5.36576565e-11,
+        "peak_absolute": 9.599880665e-11,
+        "last": -6.539141815e-12
+      }
+    },
+    "cumulative": {
+      "all_iterations": {
+        "min": -5.170901139e-10,
+        "max": 2.286159477e-09,
+        "peak_absolute": 2.286159477e-09,
+        "last": 1.790529409e-09
+      },
+      "last_20_iterations": {
+        "min": 1.605964129e-09,
+        "max": 1.997013344e-09,
+        "peak_absolute": 1.997013344e-09,
+        "last": 1.790529409e-09
+      }
+    }
+  },
+  "cumulative_reconstruction_max_error": 8.965996775100091e-19,
+  "precision": "Imbalance uses rounded monitor output. Startup time zero is excluded from solved-iteration statistics."
+}

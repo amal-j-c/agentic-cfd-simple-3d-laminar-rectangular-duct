@@ -1,0 +1,58 @@
+FoamFile
+{
+    format ascii;
+    class dictionary;
+    location "system";
+    object controlDict;
+}
+
+application foamRun;
+solver incompressibleFluid;
+
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 2000;
+deltaT 1;
+adjustTimeStep no;
+
+writeControl timeStep;
+writeInterval 100;
+purgeWrite 0;
+writeFormat ascii;
+writePrecision 10;
+writeCompression off;
+timeFormat general;
+timePrecision 6;
+runTimeModifiable false;
+
+// The module logs local, global and cumulative continuity errors.
+// Signed phi is outward-positive, so mass balance uses QinSigned + QoutSigned.
+functions
+{
+    inletFlowRate
+    {
+        type surfaceFieldValue;
+        libs ("libfieldFunctionObjects.so");
+        patch inlet;
+        fields (phi);
+        operation sum;
+        writeFields false;
+        log true;
+        writeControl timeStep;
+        writeInterval 1;
+    }
+
+    outletFlowRate
+    {
+        type surfaceFieldValue;
+        libs ("libfieldFunctionObjects.so");
+        patch outlet;
+        fields (phi);
+        operation sum;
+        writeFields false;
+        log true;
+        writeControl timeStep;
+        writeInterval 1;
+    }
+}

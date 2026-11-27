@@ -1,0 +1,1 @@
+Human-supervised Codex case study of end-to-end CFD for laminar rectangular-duct flow, with executable evidence, analytical validation, and three-grid uncertainty analysis.

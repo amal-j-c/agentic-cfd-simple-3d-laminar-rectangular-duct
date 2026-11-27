@@ -1,0 +1,24 @@
+{
+  "dimensions_m": [
+    0.2,
+    0.02,
+    0.01
+  ],
+  "density_kg_m3": 1000,
+  "dynamic_viscosity_Pa_s": 0.001,
+  "bulk_velocity_m_s": 0.02,
+  "cross_section_area_m2": 0.0002,
+  "hydraulic_diameter_m": 0.013333333333333334,
+  "reynolds_number": 266.6666666666667,
+  "maximum_velocity_m_s": 0.03983592671906643,
+  "pressure_gradient_Pa_m": -3.4983126329838776,
+  "darcy_friction_factor": 0.23322084219892517,
+  "darcy_f_Re": 62.19222458638005,
+  "volumetric_flow_m3_s": 4.000000000000001e-06,
+  "velocity_quadrature_flow_m3_s": 3.999999993354781e-06,
+  "fully_developed_full_length_drop_Pa": 0.6996625265967755,
+  "odd_fourier_terms": 256,
+  "center_speed_change_from_half_terms_m_s": 1.1767471302936983e-09,
+  "reference_basis": "Fully developed straight duct, matched to prescribed bulk flow. No-slip, steady, isothermal Newtonian laminar flow.",
+  "literature": "https://doi.org/10.1016/0735-1933(94)90046-9"
+}

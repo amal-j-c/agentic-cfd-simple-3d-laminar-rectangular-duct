@@ -1,0 +1,585 @@
+{
+  "reference": "https://doi.org/10.1115/1.2960953",
+  "uniform_linear_refinement_ratio": 2,
+  "h_m": {
+    "coarse": 0.002519842099789747,
+    "medium": 0.0012599210498948736,
+    "fine": 0.0006299605249474368
+  },
+  "gci_safety_factor": 1.25,
+  "observed_order_screen": [
+    0.25,
+    3
+  ],
+  "interpretation": "Conditional estimates require a dominant power-law error. Three levels cannot independently establish the asymptotic regime; point reconstruction is included and iterative error was not isolated.",
+  "execution_limits": {
+    "container_CPUs": 2,
+    "container_memory_GiB": 4,
+    "new_run_wall_guard_s": 600,
+    "new_run_sampled_RSS_guard_GiB": 3
+  },
+  "mesh_independence": "No acceptance tolerance was specified; judge individual reported quantities.",
+  "cases": {
+    "coarse": {
+      "cells": 2500,
+      "dims": [
+        50,
+        10,
+        5
+      ],
+      "written_time": 100,
+      "mesh_ok": true,
+      "converged": true,
+      "execution_complete": true,
+      "termination": "SIMPLE convergence",
+      "final_residuals": {
+        "p": {
+          "initial": 3.051752894e-07,
+          "final_linear": 9.539126032e-10
+        },
+        "Ux": {
+          "initial": 8.497534196e-09,
+          "final_linear": 3.038330786e-10
+        },
+        "Uy": {
+          "initial": 9.092771984e-07,
+          "final_linear": 6.078085467e-11
+        },
+        "Uz": {
+          "initial": 2.046375422e-07,
+          "final_linear": 3.265202598e-10
+        }
+      },
+      "continuity_local_global_cumulative": [
+        2.452810774e-10,
+        -1.157662461e-10,
+        1.761991676e-10
+      ],
+      "patch_faces": {
+        "inlet": 50,
+        "outlet": 50,
+        "walls": 1500
+      },
+      "inlet_signed_m3_s": -4e-06,
+      "outlet_signed_m3_s": 3.9999999954e-06,
+      "relative_mass_imbalance": 1.15e-09,
+      "absolute_mass_imbalance_kg_s": 4.6e-12,
+      "cpu_s": 0.831947,
+      "clock_s": 2.0,
+      "wall_s": 2.0,
+      "peak_sampled_rss_KiB": 141420,
+      "previous_written_time": null,
+      "previous_snapshot_absolute_change": {}
+    },
+    "medium": {
+      "cells": 20000,
+      "dims": [
+        100,
+        20,
+        10
+      ],
+      "written_time": 156,
+      "mesh_ok": true,
+      "converged": true,
+      "execution_complete": true,
+      "termination": "SIMPLE convergence",
+      "final_residuals": {
+        "p": {
+          "initial": 5.09804244e-07,
+          "final_linear": 7.455443172e-10
+        },
+        "Ux": {
+          "initial": 5.079327481e-09,
+          "final_linear": 3.92847236e-10
+        },
+        "Uy": {
+          "initial": 3.710714017e-07,
+          "final_linear": 2.503751195e-10
+        },
+        "Uz": {
+          "initial": 9.267772153e-07,
+          "final_linear": 6.466266443e-10
+        }
+      },
+      "continuity_local_global_cumulative": [
+        1.749530807e-10,
+        -6.539141815e-12,
+        1.790529409e-09
+      ],
+      "patch_faces": {
+        "inlet": 200,
+        "outlet": 200,
+        "walls": 6000
+      },
+      "inlet_signed_m3_s": -4e-06,
+      "outlet_signed_m3_s": 3.9999999997e-06,
+      "relative_mass_imbalance": 7.5e-11,
+      "absolute_mass_imbalance_kg_s": 3e-13,
+      "cpu_s": 7.754163,
+      "clock_s": 9.0,
+      "wall_s": 9.0,
+      "peak_sampled_rss_KiB": 164272,
+      "previous_written_time": 100,
+      "previous_snapshot_absolute_change": {
+        "centreline_Ux_20_mm": 0.0,
+        "centreline_Ux_50_mm": 0.0,
+        "centreline_Ux_100_mm": 2.60770320892334e-08,
+        "centreline_Ux_150_mm": 1.0058283805847168e-07,
+        "centreline_Ux_180_mm": 2.421438694000244e-08,
+        "centreline_Ux_190_mm": 2.9802322387695312e-08,
+        "pressure_drop_20_50_mm": 5.820766091346741e-10,
+        "pressure_gradient_20_50_mm": 5.632990074388999e-09,
+        "pressure_drop_50_100_mm": 8.163624443113804e-08,
+        "pressure_gradient_50_100_mm": 5.390924905590566e-06,
+        "pressure_drop_100_150_mm": 3.3400283427909017e-06,
+        "pressure_gradient_100_150_mm": 7.935593957064668e-06,
+        "pressure_drop_150_180_mm": 2.108736225636676e-06,
+        "pressure_gradient_150_180_mm": 9.971270834130408e-05,
+        "pressure_drop_180_190_mm": 7.019389158813283e-07,
+        "pressure_gradient_180_190_mm": 7.909825812379978e-05,
+        "pressure_drop_20_190_mm": 4.471348802326247e-07,
+        "pressure_gradient_20_190_mm": 8.539407589935877e-07
+      }
+    },
+    "fine": {
+      "cells": 160000,
+      "dims": [
+        200,
+        40,
+        20
+      ],
+      "written_time": 216,
+      "mesh_ok": true,
+      "converged": true,
+      "execution_complete": true,
+      "termination": "SIMPLE convergence",
+      "final_residuals": {
+        "p": {
+          "initial": 3.397445384e-07,
+          "final_linear": 5.19572086e-10
+        },
+        "Ux": {
+          "initial": 3.122170164e-08,
+          "final_linear": 9.593744002e-10
+        },
+        "Uy": {
+          "initial": 9.893975529e-07,
+          "final_linear": 9.937023531e-10
+        },
+        "Uz": {
+          "initial": 5.783240961e-07,
+          "final_linear": 5.832874691e-10
+        }
+      },
+      "continuity_local_global_cumulative": [
+        9.053003639e-11,
+        -5.834482515e-11,
+        2.45916852e-09
+      ],
+      "patch_faces": {
+        "inlet": 800,
+        "outlet": 800,
+        "walls": 24000
+      },
+      "inlet_signed_m3_s": -4e-06,
+      "outlet_signed_m3_s": 3.9999999977e-06,
+      "relative_mass_imbalance": 5.75e-10,
+      "absolute_mass_imbalance_kg_s": 2.3e-12,
+      "cpu_s": 99.690065,
+      "clock_s": 102.0,
+      "wall_s": 102.0,
+      "peak_sampled_rss_KiB": 340608,
+      "previous_written_time": 200,
+      "previous_snapshot_absolute_change": {
+        "centreline_Ux_20_mm": 0.0,
+        "centreline_Ux_50_mm": 0.0,
+        "centreline_Ux_100_mm": 0.0,
+        "centreline_Ux_150_mm": 0.0,
+        "centreline_Ux_180_mm": 5.4016709327697754e-08,
+        "centreline_Ux_190_mm": 1.8998980522155762e-07,
+        "pressure_drop_20_50_mm": 1.3096723705530167e-09,
+        "pressure_gradient_20_50_mm": 6.002665120519168e-08,
+        "pressure_drop_50_100_mm": 2.801243681460619e-09,
+        "pressure_gradient_50_100_mm": 6.980803846090566e-08,
+        "pressure_drop_100_150_mm": 1.4251781976781785e-08,
+        "pressure_gradient_100_150_mm": 1.2565265850028595e-07,
+        "pressure_drop_150_180_mm": 2.239357854705304e-07,
+        "pressure_gradient_150_180_mm": 5.555829918346689e-06,
+        "pressure_drop_180_190_mm": 5.325568963598926e-07,
+        "pressure_gradient_180_190_mm": 5.255006644055982e-05,
+        "pressure_drop_20_190_mm": 7.381299838016275e-07,
+        "pressure_gradient_20_190_mm": 1.1191740112437287e-06
+      }
+    }
+  },
+  "quantities": {
+    "centreline_Ux_20_mm": {
+      "values_coarse_medium_fine": [
+        0.025324330665171146,
+        0.027057436294853687,
+        0.02727447170764208
+      ],
+      "coarse_medium_relative_difference": 0.06405283969982688,
+      "medium_fine_relative_difference": 0.007957456155881457,
+      "diagnostic_apparent_order": 2.9973572211655184,
+      "status": "conditional",
+      "observed_order": 2.9973572211655184,
+      "richardson_extrapolation": 0.027305541752999693,
+      "fine_gci_fraction": 0.0014239526658231924,
+      "medium_gci_fraction": 0.011461981072519131,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.0,
+        "fine": 0.0
+      }
+    },
+    "centreline_Ux_50_mm": {
+      "values_coarse_medium_fine": [
+        0.030132250860333443,
+        0.031747328117489815,
+        0.0322419498115778
+      ],
+      "coarse_medium_relative_difference": 0.05087285617168568,
+      "medium_fine_relative_difference": 0.015340936170999433,
+      "diagnostic_apparent_order": 1.7072057550540012,
+      "status": "conditional",
+      "observed_order": 1.7072057550540012,
+      "richardson_extrapolation": 0.03246029905123214,
+      "fine_gci_fraction": 0.008465261907638221,
+      "medium_gci_fraction": 0.028072084172870434,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.0,
+        "fine": 0.0
+      }
+    },
+    "centreline_Ux_100_mm": {
+      "values_coarse_medium_fine": [
+        0.03362675756216049,
+        0.035186830908060074,
+        0.035852083936333656
+      ],
+      "coarse_medium_relative_difference": 0.04433685289749193,
+      "medium_fine_relative_difference": 0.018555491208124546,
+      "diagnostic_apparent_order": 1.2296387804984121,
+      "status": "conditional",
+      "observed_order": 1.2296387804984121,
+      "richardson_extrapolation": 0.036346665455002466,
+      "fine_gci_fraction": 0.017243820455007886,
+      "medium_gci_fraction": 0.04120272119606802,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 3.919866724531366e-05,
+        "fine": 0.0
+      }
+    },
+    "centreline_Ux_150_mm": {
+      "values_coarse_medium_fine": [
+        0.03527814522385597,
+        0.03680120408535004,
+        0.03752903267741203
+      ],
+      "coarse_medium_relative_difference": 0.041386114920635694,
+      "medium_fine_relative_difference": 0.01939374772374727,
+      "diagnostic_apparent_order": 1.0653010662608111,
+      "status": "conditional",
+      "observed_order": 1.0653010662608111,
+      "richardson_extrapolation": 0.03819517238535005,
+      "fine_gci_fraction": 0.022187479279840074,
+      "medium_gci_fraction": 0.047347917501798835,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.0001381957773512476,
+        "fine": 0.0
+      }
+    },
+    "centreline_Ux_180_mm": {
+      "values_coarse_medium_fine": [
+        0.03586408495903015,
+        0.03737441450357437,
+        0.03812365047633648
+      ],
+      "coarse_medium_relative_difference": 0.04041078809140346,
+      "medium_fine_relative_difference": 0.01965278674525573,
+      "diagnostic_apparent_order": 1.0113712971255524,
+      "status": "conditional",
+      "observed_order": 1.0113712971255524,
+      "richardson_extrapolation": 0.038861213587750444,
+      "fine_gci_fraction": 0.02418325311842097,
+      "medium_gci_fraction": 0.04972650086711991,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 3.231877248329989e-05,
+        "fine": 7.209572323197669e-05
+      }
+    },
+    "centreline_Ux_190_mm": {
+      "values_coarse_medium_fine": [
+        0.03601929172873497,
+        0.037523748353123665,
+        0.03827843442559242
+      ],
+      "coarse_medium_relative_difference": 0.040093452557850774,
+      "medium_fine_relative_difference": 0.019715698507360716,
+      "diagnostic_apparent_order": 0.9952939573213097,
+      "status": "conditional",
+      "observed_order": 0.9952939573213097,
+      "richardson_extrapolation": 0.039038068244925374,
+      "fine_gci_fraction": 0.024806194098976577,
+      "medium_gci_fraction": 0.05044538319942563,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 3.948969442380834e-05,
+        "fine": 0.00025174680195177816
+      }
+    },
+    "pressure_drop_20_50_mm": {
+      "values_coarse_medium_fine": [
+        0.14744786312803626,
+        0.15426848374772817,
+        0.15907401699223556
+      ],
+      "coarse_medium_relative_difference": 0.044212663883087866,
+      "medium_fine_relative_difference": 0.03020941656827555,
+      "diagnostic_apparent_order": 0.505206490369968,
+      "status": "conditional",
+      "observed_order": 0.505206490369968,
+      "richardson_extrapolation": 0.17053414028438366,
+      "fine_gci_fraction": 0.0900533876370541,
+      "medium_gci_fraction": 0.13179665850652905,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 1.2112633073550664e-07,
+        "fine": 2.7253424415488994e-07
+      }
+    },
+    "pressure_gradient_20_50_mm": {
+      "values_coarse_medium_fine": [
+        -4.875902242342674,
+        -5.107195331807053,
+        -5.2658683223032074
+      ],
+      "coarse_medium_relative_difference": 0.04528769205749993,
+      "medium_fine_relative_difference": 0.030132350599065782,
+      "diagnostic_apparent_order": 0.5436655902025956,
+      "status": "conditional",
+      "observed_order": 0.5436655902025956,
+      "richardson_extrapolation": -5.612564598825899,
+      "fine_gci_fraction": 0.08229798375661151,
+      "medium_gci_fraction": 0.1236905077507663,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 3.550062336869812e-08,
+        "fine": 3.78304152568716e-07
+      }
+    },
+    "pressure_drop_50_100_mm": {
+      "values_coarse_medium_fine": [
+        0.19177876878529787,
+        0.20487713249167427,
+        0.20917749381624162
+      ],
+      "coarse_medium_relative_difference": 0.06393277544973786,
+      "medium_fine_relative_difference": 0.02055843220086159,
+      "diagnostic_apparent_order": 1.60685680847332,
+      "status": "conditional",
+      "observed_order": 1.60685680847332,
+      "richardson_extrapolation": 0.21127946045813198,
+      "fine_gci_fraction": 0.012560903443422694,
+      "medium_gci_fraction": 0.03906199711379386,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 1.898357795303429e-05,
+        "fine": 6.51397282702157e-07
+      }
+    },
+    "pressure_gradient_50_100_mm": {
+      "values_coarse_medium_fine": [
+        -3.8216773261488917,
+        -4.083595329493164,
+        -4.16865530683911
+      ],
+      "coarse_medium_relative_difference": 0.06413906918068213,
+      "medium_fine_relative_difference": 0.02040465595857639,
+      "diagnostic_apparent_order": 1.6225628531576666,
+      "status": "conditional",
+      "observed_order": 1.6225628531576666,
+      "richardson_extrapolation": -4.20956495572415,
+      "fine_gci_fraction": 0.012267039930695204,
+      "medium_gci_fraction": 0.038559656401672734,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 6.337792548033776e-05,
+        "fine": 8.206919474830189e-07
+      }
+    },
+    "pressure_drop_100_150_mm": {
+      "values_coarse_medium_fine": [
+        0.17263511545024812,
+        0.18471668183337897,
+        0.1881396982298611
+      ],
+      "coarse_medium_relative_difference": 0.06540593011533659,
+      "medium_fine_relative_difference": 0.018194014493953477,
+      "diagnostic_apparent_order": 1.8194674050779873,
+      "status": "conditional",
+      "observed_order": 1.8194674050779873,
+      "richardson_extrapolation": 0.18949293188545618,
+      "fine_gci_fraction": 0.008990883292622322,
+      "medium_gci_fraction": 0.032321458494376565,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.0009757558702387426,
+        "fine": 4.1635155447775564e-06
+      }
+    },
+    "pressure_gradient_100_150_mm": {
+      "values_coarse_medium_fine": [
+        -3.449499891750616,
+        -3.691031078900718,
+        -3.7593539421878495
+      ],
+      "coarse_medium_relative_difference": 0.06543732143865781,
+      "medium_fine_relative_difference": 0.01817409702247114,
+      "diagnostic_apparent_order": 1.8217691436472454,
+      "status": "conditional",
+      "observed_order": 1.8217691436472454,
+      "richardson_extrapolation": -3.7863042269296208,
+      "fine_gci_fraction": 0.008961075877736818,
+      "medium_gci_fraction": 0.032265085958473404,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.00011614843955989978,
+        "fine": 1.8391011801162721e-06
+      }
+    },
+    "pressure_drop_150_180_mm": {
+      "values_coarse_medium_fine": [
+        0.10002247734519187,
+        0.10700649669161066,
+        0.10896884311023314
+      ],
+      "coarse_medium_relative_difference": 0.06526724603036499,
+      "medium_fine_relative_difference": 0.018008325706801893,
+      "diagnostic_apparent_order": 1.8314778082605458,
+      "status": "conditional",
+      "observed_order": 1.8314778082605458,
+      "richardson_extrapolation": 0.1097356798839635,
+      "fine_gci_fraction": 0.008796514120951894,
+      "medium_gci_fraction": 0.031881045505796,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.0010745993702360487,
+        "fine": 0.00011411633712855279
+      }
+    },
+    "pressure_gradient_150_180_mm": {
+      "values_coarse_medium_fine": [
+        -3.3337930399870865,
+        -3.566412707157476,
+        -3.63181907158787
+      ],
+      "coarse_medium_relative_difference": 0.06522511169375943,
+      "medium_fine_relative_difference": 0.018009257383462606,
+      "diagnostic_apparent_order": 1.8304701462110908,
+      "status": "conditional",
+      "observed_order": 1.8304701462110908,
+      "richardson_extrapolation": -3.6574031156675058,
+      "fine_gci_fraction": 0.008805519897653604,
+      "medium_gci_fraction": 0.031891432645827944,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.001524510790496832,
+        "fine": 8.494326151179425e-05
+      }
+    },
+    "pressure_drop_180_190_mm": {
+      "values_coarse_medium_fine": [
+        0.03299777708889451,
+        0.03529960640662466,
+        0.03594775642341119
+      ],
+      "coarse_medium_relative_difference": 0.0652083564676282,
+      "medium_fine_relative_difference": 0.01803033294073449,
+      "diagnostic_apparent_order": 1.8283811864537898,
+      "status": "conditional",
+      "observed_order": 1.8283811864537898,
+      "richardson_extrapolation": 0.03620179506561991,
+      "fine_gci_fraction": 0.008833605608668594,
+      "medium_gci_fraction": 0.031947546688011204,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.0010829883479159317,
+        "fine": 0.0008216568426554421
+      }
+    },
+    "pressure_gradient_180_190_mm": {
+      "values_coarse_medium_fine": [
+        -3.2995992058369774,
+        -3.5299257054000552,
+        -3.594745073149366
+      ],
+      "coarse_medium_relative_difference": 0.06524967344517364,
+      "medium_fine_relative_difference": 0.01803170083839145,
+      "diagnostic_apparent_order": 1.829183552139649,
+      "status": "conditional",
+      "observed_order": 1.829183552139649,
+      "richardson_extrapolation": -3.620130990900319,
+      "fine_gci_fraction": 0.008827440205903208,
+      "medium_gci_fraction": 0.031943053844684495,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 0.001220287405914116,
+        "fine": 0.000810715504720708
+      }
+    },
+    "pressure_drop_20_190_mm": {
+      "values_coarse_medium_fine": [
+        0.6448820017976686,
+        0.6861684011710167,
+        0.7013078085719826
+      ],
+      "coarse_medium_relative_difference": 0.06016948507522152,
+      "medium_fine_relative_difference": 0.021587393175890965,
+      "diagnostic_apparent_order": 1.447357869893502,
+      "status": "conditional",
+      "observed_order": 1.447357869893502,
+      "richardson_extrapolation": 0.710073698609908,
+      "fine_gci_fraction": 0.015624184435816155,
+      "medium_gci_fraction": 0.043548525037903206,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 2.9534503457783847e-05,
+        "fine": 4.875554004541395e-05
+      }
+    },
+    "pressure_gradient_20_190_mm": {
+      "values_coarse_medium_fine": [
+        -3.672496436678169,
+        -3.9202687100013085,
+        -4.000537575801209
+      ],
+      "coarse_medium_relative_difference": 0.06320288012171922,
+      "medium_fine_relative_difference": 0.020064519899884847,
+      "diagnostic_apparent_order": 1.6261023357872455,
+      "status": "conditional",
+      "observed_order": 1.6261023357872455,
+      "richardson_extrapolation": -4.039003007114351,
+      "fine_gci_fraction": 0.012018832027042818,
+      "medium_gci_fraction": 0.03785910670170715,
+      "prior_snapshot_change_over_medium_fine_gap": {
+        "medium": 1.0638505359255328e-05,
+        "fine": 1.3942815811471412e-05
+      }
+    }
+  },
+  "mid_width_profile_differences": {
+    "20": {
+      "coarse_medium_relative_L2": 0.08508555133453923,
+      "medium_fine_relative_L2": 0.01864323599172762
+    },
+    "50": {
+      "coarse_medium_relative_L2": 0.07002902107894131,
+      "medium_fine_relative_L2": 0.01678594531582652
+    },
+    "100": {
+      "coarse_medium_relative_L2": 0.06555000978378524,
+      "medium_fine_relative_L2": 0.017099979982145116
+    },
+    "150": {
+      "coarse_medium_relative_L2": 0.06507536841597047,
+      "medium_fine_relative_L2": 0.017462161681086455
+    },
+    "180": {
+      "coarse_medium_relative_L2": 0.06507226305245302,
+      "medium_fine_relative_L2": 0.017624413877908616
+    },
+    "190": {
+      "coarse_medium_relative_L2": 0.06502027153612434,
+      "medium_fine_relative_L2": 0.017665977543869664
+    }
+  }
+}

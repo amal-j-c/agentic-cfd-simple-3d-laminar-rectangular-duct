@@ -1,0 +1,13 @@
+agentic-ai
+codex
+computational-fluid-dynamics
+openfoam
+freecad
+gmsh
+paraview
+scientific-computing
+engineering-automation
+verification-and-validation
+mesh-convergence
+reproducible-research
+human-in-the-loop

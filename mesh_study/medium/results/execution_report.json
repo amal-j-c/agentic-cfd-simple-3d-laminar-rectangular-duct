@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "command": "foamRun",
+  "solver_module": "incompressibleFluid",
+  "openfoam_build": "14-a4867fc914c1",
+  "container": "openfoam14",
+  "case": "/work/<case>",
+  "container_limits": {
+    "cpu_count_equivalent": 2,
+    "memory_bytes": 4294967296,
+    "memory_plus_swap_bytes": 8589934592
+  },
+  "solver_processes": 1,
+  "cpu_seconds": 7.754163,
+  "solver_clock_seconds": 9.0,
+  "runner_wall_seconds": 9.0,
+  "peak_resident_memory_kib": 164272,
+  "peak_memory_method": "Sampled solver process Linux VmHWM at 0.2 s intervals, lower bound on process peak",
+  "initial_time": 0,
+  "written_solution_times": [
+    100,
+    156
+  ],
+  "final_time": 156,
+  "checks": {
+    "pre_simulation_checkMesh": "PASS",
+    "solver_execution": "PASS",
+    "runtime_model_selection": "PASS",
+    "zero_time_initialization": "PASS",
+    "iteration_history": "PASS",
+    "convergence": "PASS",
+    "finite_final_solution_fields": "PASS",
+    "expected_solution_times": "PASS",
+    "flow_monitor_vs_written_phi": "PASS",
+    "paraview_entry_point_exists": "PASS"
+  }
+}

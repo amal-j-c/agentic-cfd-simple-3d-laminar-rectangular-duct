@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "gmsh_version": "4.15.2",
+  "source": "geometry/channel.step",
+  "mesh": "mesh/channel.msh",
+  "step_scale_to_m": 0.001,
+  "requested_cells_xyz": [
+    50,
+    10,
+    5
+  ],
+  "nominal_cell_spacing_m": [
+    0.004,
+    0.002,
+    0.002
+  ],
+  "checks": {
+    "imported_step_solids": {
+      "status": "PASS",
+      "actual": 1,
+      "expected": 1
+    },
+    "imported_curves": {
+      "status": "PASS",
+      "actual": 12,
+      "expected": 12
+    },
+    "inlet_outlet_wall_surface_counts": {
+      "status": "PASS",
+      "actual": [
+        1,
+        1,
+        4
+      ],
+      "expected": [
+        1,
+        1,
+        4
+      ]
+    },
+    "mesh_format": {
+      "status": "PASS",
+      "actual": [
+        "2.2 0 8"
+      ],
+      "expected": [
+        "2.2 0 8"
+      ]
+    },
+    "physical_names": {
+      "status": "PASS",
+      "actual": [
+        "2 1 \"inlet\"",
+        "2 2 \"outlet\"",
+        "2 3 \"walls\"",
+        "3 4 \"fluid\""
+      ],
+      "expected": [
+        "2 1 \"inlet\"",
+        "2 2 \"outlet\"",
+        "2 3 \"walls\"",
+        "3 4 \"fluid\""
+      ]
+    },
+    "node_count": {
+      "status": "PASS",
+      "actual": 3366,
+      "expected": 3366
+    },
+    "mesh_min_m": {
+      "status": "PASS",
+      "actual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mesh_max_m": {
+      "status": "PASS",
+      "actual": [
+        0.2,
+        0.02,
+        0.01
+      ],
+      "expected": [
+        0.2,
+        0.02,
+        0.01
+      ]
+    },
+    "structured_grid_nodes": {
+      "status": "PASS",
+      "actual": 3366,
+      "expected": 3366
+    },
+    "physical_group_element_counts": {
+      "status": "PASS",
+      "actual": {
+        "inlet": 50,
+        "outlet": 50,
+        "walls": 1500,
+        "fluid": 2500
+      },
+      "expected": {
+        "inlet": 50,
+        "outlet": 50,
+        "walls": 1500,
+        "fluid": 2500
+      }
+    },
+    "structured_hexahedral_cells": {
+      "status": "PASS",
+      "actual": 2500,
+      "expected": 2500
+    },
+    "integrated_hex_count": {
+      "status": "PASS",
+      "actual": 2500,
+      "expected": 2500
+    },
+    "positive_cell_volumes_m3": {
+      "status": "PASS",
+      "actual": 1.599999999999914e-08,
+      "expected": "minimum > 0"
+    },
+    "total_mesh_volume_m3": {
+      "status": "PASS",
+      "actual": 3.9999999999999996e-05,
+      "expected": 4e-05
+    }
+  },
+  "physical_group_entities": {
+    "inlet": [
+      1
+    ],
+    "outlet": [
+      2
+    ],
+    "walls": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "fluid": [
+      1
+    ]
+  },
+  "maximum_cell_volume_m3": 1.600000000000067e-08,
+  "minimum_jacobian_determinant": 1.9999999999998864e-09
+}

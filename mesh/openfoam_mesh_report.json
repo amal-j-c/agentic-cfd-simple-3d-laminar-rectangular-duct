@@ -1,0 +1,283 @@
+{
+  "status": "PASS",
+  "source": "mesh/channel.msh",
+  "mesh": "constant/polyMesh",
+  "openfoam_build": "14-a4867fc914c1",
+  "check_mesh_command": "checkMesh -constant -allGeometry -allTopology",
+  "patches": {
+    "inlet": {
+      "type": "patch",
+      "physical_type": "patch",
+      "faces": 200,
+      "area_m2": 0.0002,
+      "start_face": 56800
+    },
+    "outlet": {
+      "type": "patch",
+      "physical_type": "patch",
+      "faces": 200,
+      "area_m2": 0.0002,
+      "start_face": 57000
+    },
+    "walls": {
+      "type": "wall",
+      "physical_type": "wall",
+      "faces": 6000,
+      "area_m2": 0.012000000000000002,
+      "start_face": 57200
+    }
+  },
+  "checks": {
+    "gmshToFoam_exit_code": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "checkMesh_exit_code": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "all_geometry_and_topology_checks": {
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    "bounding_box_origin_m": {
+      "actual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    "dimensions_m": {
+      "actual": [
+        0.2,
+        0.02,
+        0.01
+      ],
+      "expected": [
+        0.2,
+        0.02,
+        0.01
+      ],
+      "status": "PASS"
+    },
+    "si_scale_preserved": {
+      "actual": {
+        "step_scale_to_m": 0.001,
+        "source_max_m": [
+          0.2,
+          0.02,
+          0.01
+        ],
+        "converted_max_m": [
+          0.2,
+          0.02,
+          0.01
+        ]
+      },
+      "expected": {
+        "step_scale_to_m": 0.001,
+        "source_max_m": [
+          0.2,
+          0.02,
+          0.01
+        ],
+        "converted_max_m": [
+          0.2,
+          0.02,
+          0.01
+        ]
+      },
+      "status": "PASS"
+    },
+    "cell_count": {
+      "actual": 20000,
+      "expected": 20000,
+      "status": "PASS"
+    },
+    "hexahedra": {
+      "actual": 20000,
+      "expected": 20000,
+      "status": "PASS"
+    },
+    "prisms": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "wedges": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "pyramids": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "tet_wedges": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "tetrahedra": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "polyhedra": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "positive_cell_volumes_m3": {
+      "actual": {
+        "min": 2e-09,
+        "max": 2e-09
+      },
+      "expected": "minimum > 0 and checkMesh OK",
+      "status": "PASS"
+    },
+    "domain_volume_m3": {
+      "actual": 4e-05,
+      "expected": 4e-05,
+      "status": "PASS"
+    },
+    "connected_regions": {
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    "face_connectivity": {
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    "max_aspect_ratio": {
+      "actual": 2.0,
+      "expected": "checkMesh OK",
+      "status": "PASS"
+    },
+    "max_skewness": {
+      "actual": 1.09421e-13,
+      "expected": "checkMesh OK",
+      "status": "PASS"
+    },
+    "max_non_orthogonality_deg": {
+      "actual": 0.0,
+      "expected": "checkMesh OK",
+      "status": "PASS"
+    },
+    "boundary_patch_count": {
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    "inlet_type": {
+      "actual": [
+        "patch",
+        "patch"
+      ],
+      "expected": [
+        "patch",
+        "patch"
+      ],
+      "status": "PASS"
+    },
+    "inlet_face_count": {
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    "inlet_topology": {
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    "inlet_area_m2": {
+      "actual": 0.0002,
+      "expected": 0.0002,
+      "status": "PASS"
+    },
+    "inlet_plane_x_m": {
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    "outlet_type": {
+      "actual": [
+        "patch",
+        "patch"
+      ],
+      "expected": [
+        "patch",
+        "patch"
+      ],
+      "status": "PASS"
+    },
+    "outlet_face_count": {
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    "outlet_topology": {
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    "outlet_area_m2": {
+      "actual": 0.0002,
+      "expected": 0.0002,
+      "status": "PASS"
+    },
+    "outlet_plane_x_m": {
+      "actual": 0.2,
+      "expected": 0.2,
+      "status": "PASS"
+    },
+    "walls_type": {
+      "actual": [
+        "wall",
+        "wall"
+      ],
+      "expected": [
+        "wall",
+        "wall"
+      ],
+      "status": "PASS"
+    },
+    "walls_face_count": {
+      "actual": 6000,
+      "expected": 6000,
+      "status": "PASS"
+    },
+    "walls_topology": {
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    "walls_faces_by_plane_ymin_ymax_zmin_zmax": {
+      "actual": [
+        1000,
+        1000,
+        2000,
+        2000
+      ],
+      "expected": [
+        1000,
+        1000,
+        2000,
+        2000
+      ],
+      "status": "PASS"
+    }
+  }
+}

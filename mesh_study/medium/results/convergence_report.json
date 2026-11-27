@@ -1,0 +1,162 @@
+{
+  "solver_execution": "PASS",
+  "numerical_convergence": "PASS",
+  "termination": "SIMPLE residual convergence",
+  "iterations": 156,
+  "outer_residual_target": {
+    "p": 1e-06,
+    "U": 1e-06
+  },
+  "residuals": {
+    "p": {
+      "initial": 5.09804244e-07,
+      "final_linear": 7.455443172e-10
+    },
+    "Ux": {
+      "initial": 5.079327481e-09,
+      "final_linear": 3.92847236e-10
+    },
+    "Uy": {
+      "initial": 3.710714017e-07,
+      "final_linear": 2.503751195e-10
+    },
+    "Uz": {
+      "initial": 9.267772153e-07,
+      "final_linear": 6.466266443e-10
+    }
+  },
+  "continuity": {
+    "local": 1.749530807e-10,
+    "global": -6.539141815e-12,
+    "cumulative": 1.790529409e-09
+  },
+  "flow": {
+    "signed_inlet_m3_s": -4e-06,
+    "signed_outlet_m3_s": 3.9999999997e-06,
+    "net_outward_m3_s": -3e-16,
+    "relative_imbalance": 7.5e-11,
+    "relative_imbalance_percent": 7.5e-09,
+    "absolute_mass_imbalance_kg_s": 3e-13,
+    "continuity_derived_net_outward_m3_s": -2.615656726e-16,
+    "written_phi_patch_integrals_m3_s": {
+      "inlet": -4e-06,
+      "outlet": 3.99999999969e-06
+    },
+    "balance_basis": "Signed surfaceFieldValue outputs at the final iteration. The net is limited by monitor output precision."
+  },
+  "final_internal_cell_field_ranges": {
+    "velocity_magnitude_m_s": {
+      "min": 0.0019284599285959607,
+      "max": 0.03765610108133394
+    },
+    "kinematic_gauge_pressure_m2_s2": {
+      "min": 3.483848295e-06,
+      "max": 0.0009972738781
+    },
+    "sample_count": 20000
+  },
+  "prescribed_boundary_values": {
+    "wall_speed_m_s": 0,
+    "outlet_kinematic_gauge_pressure_m2_s2": 0
+  },
+  "status": "PASS",
+  "iteration_limit": 2000,
+  "phase_10_checks": {
+    "solver_execution": "PASS",
+    "numerical_convergence": "PASS",
+    "complete_log_residual_and_flow_history": "PASS",
+    "late_residual_medians_decreasing": "PASS",
+    "continuity_cumulative_consistent_with_global": "PASS",
+    "finite_solution_fields": "PASS"
+  },
+  "residual_trends": {
+    "p": {
+      "first": 1.0,
+      "last": 5.09804244e-07,
+      "peak": 1.0,
+      "peak_iteration": 1,
+      "increase_count": 12,
+      "direction_reversals": 12,
+      "last_20_increase_count": 0,
+      "last_20_first_half_median": 2.6583263785e-06,
+      "last_20_second_half_median": 8.742172931e-07
+    },
+    "Ux": {
+      "first": 1.0,
+      "last": 5.079327481e-09,
+      "peak": 1.0,
+      "peak_iteration": 1,
+      "increase_count": 9,
+      "direction_reversals": 18,
+      "last_20_increase_count": 0,
+      "last_20_first_half_median": 2.6376793765e-08,
+      "last_20_second_half_median": 8.883629316999999e-09
+    },
+    "Uy": {
+      "first": 0.0001212761145,
+      "last": 3.710714017e-07,
+      "peak": 0.3508374842,
+      "peak_iteration": 2,
+      "increase_count": 5,
+      "direction_reversals": 7,
+      "last_20_increase_count": 0,
+      "last_20_first_half_median": 2.0360114515e-06,
+      "last_20_second_half_median": 6.747936397e-07
+    },
+    "Uz": {
+      "first": 0.0001301993689,
+      "last": 9.267772153e-07,
+      "peak": 0.3398766151,
+      "peak_iteration": 2,
+      "increase_count": 6,
+      "direction_reversals": 7,
+      "last_20_increase_count": 0,
+      "last_20_first_half_median": 5.0237076350000006e-06,
+      "last_20_second_half_median": 1.6569641955e-06
+    }
+  },
+  "trend_assessment": "Residuals were non-monotonic. All late medians decreased and both targets were achieved. No sustained stagnation above target or divergence was observed.",
+  "monitored_quantity_stability": {
+    "last_20_iterations": [
+      137,
+      156
+    ],
+    "maximum_flow_peak_to_peak_fraction_of_inlet": 1.475e-09,
+    "scope": "Inlet and outlet flow histories. Field extrema are saved snapshots."
+  },
+  "finite_field_scan": {
+    "0/p": {
+      "numeric_components_checked": 2,
+      "finite": true
+    },
+    "0/U": {
+      "numeric_components_checked": 6,
+      "finite": true
+    },
+    "100/p": {
+      "numeric_components_checked": 20001,
+      "finite": true
+    },
+    "100/phi": {
+      "numeric_components_checked": 57201,
+      "finite": true
+    },
+    "100/U": {
+      "numeric_components_checked": 60003,
+      "finite": true
+    },
+    "156/p": {
+      "numeric_components_checked": 20001,
+      "finite": true
+    },
+    "156/phi": {
+      "numeric_components_checked": 57201,
+      "finite": true
+    },
+    "156/U": {
+      "numeric_components_checked": 60003,
+      "finite": true
+    }
+  },
+  "mass_conservation_report": "results/mass_conservation.json"
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+*.FCStd1
+/replay-*/
+/mesh_study/fine/100/
+/mesh_study/fine/mesh/channel.msh
