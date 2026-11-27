@@ -1,1 +1,23 @@
 * -text
+
+# Generated CAD, Gmsh meshes, and converted OpenFOAM meshes.
+*.FCStd linguist-generated
+*.step linguist-generated
+**/mesh/channel.msh linguist-generated
+**/constant/polyMesh/** linguist-generated
+
+# Saved OpenFOAM time directories and post-processing outputs.
+/[1-9]*/** linguist-generated
+/mesh_study/*/[1-9]*/** linguist-generated
+**/postProcessing/** linguist-generated
+**/results/** linguist-generated
+/reports/FINAL_CFD_REPORT.html linguist-generated
+
+# OpenFOAM inputs are case configuration.
+**/0/U -linguist-detectable
+**/0/p -linguist-detectable
+**/constant/momentumTransport -linguist-detectable
+**/constant/physicalProperties -linguist-detectable
+**/system/controlDict -linguist-detectable
+**/system/fvSchemes -linguist-detectable
+**/system/fvSolution -linguist-detectable

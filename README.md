@@ -1,10 +1,27 @@
 ﻿# End-to-End Agentic CFD Workflow: Laminar Flow Through a Rectangular Duct
 
-A human-supervised case study in using **OpenAI Codex** to carry out computational engineering across installed CAD, meshing, simulation and visualization software. The evidence is the record of tool execution and scientific checks, including the cases where the expected result was not achieved.
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-334155?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-334155?style=flat-square)
+![Human-in-the-loop](https://img.shields.io/badge/Human--in--the--loop-334155?style=flat-square)
+
+![Computational Fluid Dynamics](https://img.shields.io/badge/Computational%20Fluid%20Dynamics-155e75?style=flat-square)
+![Scientific Computing](https://img.shields.io/badge/Scientific%20Computing-155e75?style=flat-square)
+![Finite Volume Method](https://img.shields.io/badge/Finite%20Volume%20Method-155e75?style=flat-square)
+
+![FreeCAD 1.1.4](https://img.shields.io/badge/FreeCAD-1.1.4-1e40af?style=flat-square)
+![Gmsh 4.15.2](https://img.shields.io/badge/Gmsh-4.15.2-1e40af?style=flat-square)
+![OpenFOAM v14](https://img.shields.io/badge/OpenFOAM-v14-1e40af?style=flat-square)
+![ParaView 6.2.1](https://img.shields.io/badge/ParaView-6.2.1-1e40af?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1e40af?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-1e40af?style=flat-square)
+
+This case study documents how **OpenAI Codex**, under human scientific supervision, orchestrated a three-dimensional laminar-flow study from CAD and mesh generation through finite-volume simulation, visualization, analytical comparison, and a three-grid convergence analysis. Python and PowerShell automate the engineering steps. Saved cases, analysis scripts, and execution logs document the workflow and its unresolved findings.
 
 ## Research question
 
 Can a coding agent, given stage-wise engineering specifications and specialist oversight, carry a CFD task from interface discovery through numerical and analytical validation? The case is steady, three-dimensional incompressible laminar water flow through a 200 × 20 × 10 mm duct with a uniform 0.02 m/s inlet, no-slip walls, and zero outlet gauge pressure. The inlet-based Reynolds number is 266.67.
+
+The finite-volume model uses SIMPLE pressure–velocity coupling. Residual and mass-balance checks assess iterative convergence and conservation. The fully developed Fourier solution provides an analytical reference for the velocity profile and pressure gradient, and the three-grid study measures sensitivity to spatial discretization.
 
 | Finding | Measured evidence |
 | --- | --- |
